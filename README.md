@@ -93,3 +93,11 @@ The original retail orders dataset (65.7 MB) is stored in Google Drive.
 [Download retail_orders_raw.csv](https://drive.google.com/file/d/1OjNSIDMVnSWpNsBB_56fLIZ1-luAPlXQ/view?usp=sharing)
 
 This dataset is used for data profiling, cleaning, and structural validation.
+**Cleaned Dataset:**
+
+[Download retail_orders_clean.csv](https://drive.google.com/file/d/1uZPenjeJnP788KVzyM2UV7z4HUjfaza6/view?usp=sharing)
+
+**Validation Report:**
+
+[View validation_report.txt](https://drive.google.com/file/d/1O1Y2apP986aukrqwrI4pQWlLoKx05s6q/view?usp=sharing)
+
