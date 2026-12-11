@@ -81,3 +81,15 @@ Data-Cleaning-Project/
    jupyter nbconvert --to notebook --execute --inplace data_cleaning.ipynb
    ```
 3. Executing the notebook reads `retail_orders_raw.csv` (without modifying it) and regenerates `retail_orders_clean.csv`, `cleaning_log.csv`, and `validation_report.txt`.
+
+---
+
+## Dataset Download
+
+The original retail orders dataset (65.7 MB) is stored in Google Drive.
+
+**Raw Dataset:**
+
+[Download retail_orders_raw.csv](https://drive.google.com/file/d/1OjNSIDMVnSWpNsBB_56fLIZ1-luAPlXQ/view?usp=sharing)
+
+This dataset is used for data profiling, cleaning, and structural validation.
